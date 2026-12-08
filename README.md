@@ -32,3 +32,9 @@ git clone https://github.com/anarchy84/naver-smartplace-setup.git "$HOME/.claude
 | 사진 | “첨부한 외관 사진을 대표로, 내부 사진을 그 뒤에 배치할 순서를 보여줘.” |
 
 실행 가능 범위는 업종, 예약 유형, 계정 권한에 따라 달라집니다. 작업별 절차와 네이버 공식 도움말은 [스킬 본문](SKILL.md)에서 확인할 수 있습니다.
+
+---
+
+**만든 사람: 인디해커 제스토코스트** · 기획부터 개발·영상·마케팅까지 AI로 혼자 다 하는 1인 개발자
+
+[유튜브 @jesto_cost](https://www.youtube.com/@jesto_cost) · [jestocost.kr](https://jestocost.kr/?utm_source=github&utm_medium=readme&utm_campaign=naver-smartplace-setup) · [무료 플레이스 점검 키트](https://jestocost.kr/ebook/naver-place?utm_source=github&utm_medium=readme&utm_campaign=naver-smartplace-setup) · [다른 무료 스킬](https://github.com/anarchy84)

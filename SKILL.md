@@ -1,6 +1,10 @@
 ---
 name: naver-smartplace-setup
 description: 네이버 스마트플레이스 매장을 설정하고 운영한다. 업체 정보·영업시간·시술·예약상품 설정, 예약자 조회·확정·변경·취소·이용 처리, 네이버 톡톡 상담·답장·단체 메시지, 사진 업로드·대표 지정·정렬, 소식·리뷰 답글·쿠폰·통계를 다룬다. 매장 운영을 자연어·목록·사진으로 한꺼번에 맡기거나 개별 작업을 요청할 때 사용한다.
+metadata:
+  author: 인디해커 제스토코스트
+  homepage: https://jestocost.kr
+  youtube: https://www.youtube.com/@jesto_cost
 ---
 
 # 네이버 스마트플레이스 매장 설정과 운영
